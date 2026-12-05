@@ -1,0 +1,32 @@
+{
+  "clustering": {
+    "silhouette": 0.18940249324763914,
+    "davies_bouldin": 1.387003227612721,
+    "teams": 30
+  },
+  "classification": {
+    "accuracy": 0.8680124223602484,
+    "precision": 0.8620689655172413,
+    "recall": 0.8211678832116789,
+    "f1": 0.8411214953271028,
+    "roc_auc": 0.9433320181495364
+  },
+  "regression": {
+    "rmse": 1.194485988380144,
+    "mae": 0.8651329410661911,
+    "r2": 0.99278234382148
+  },
+  "time_series": {
+    "mae": 8.222678463260793,
+    "rmse": 11.11695006377165,
+    "mape_percent": 8.098547967351422,
+    "train_observations": 168,
+    "test_observations": 42
+  },
+  "notes": [
+    "Model artifacts are JSON parameters; no pickle files are used.",
+    "Classification and regression use completed-game box-score statistics, not pre-game inputs.",
+    "Clustering groups team-level average statistics.",
+    "Time series forecasts daily mean team points using SES."
+  ]
+}
